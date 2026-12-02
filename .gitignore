@@ -1,0 +1,16 @@
+/build/
+/out/
+/external/
+/vcpkg_installed/
+/installer/
+/dist/
+/CMakeUserPresets.json
+*.user
+*.suo
+*.pfx
+*.cer
+*.log
+*.zip
+*.msix
+*.msi
+*.wixpdb
